@@ -11,6 +11,9 @@
 
 
 2. **Working from home: Set up VPN**\
+- Setup two two-factor:
+https://account.forms.univie.ac.at/zweiten-faktor-einrichten/index.html?lang=en
+- Follow instructions here:
 https://zid.univie.ac.at/en/vpn/
 
 <!---
