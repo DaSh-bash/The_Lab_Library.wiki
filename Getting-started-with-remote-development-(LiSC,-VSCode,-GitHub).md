@@ -155,7 +155,7 @@ You can always use the terminal with traditional:
 In your GitHub folder create log file, `[name of repository].log` 
 This is your personal project log/scratchpad, you can develop short scripts and add notes here, while you work.
 
-> [!question] Test
+> [!NOTE] Test
 > 1. Modify your log in VSCode text editor, add today's date
 > 2. Document today's work
 > 3. Commit to changes to GitHub
