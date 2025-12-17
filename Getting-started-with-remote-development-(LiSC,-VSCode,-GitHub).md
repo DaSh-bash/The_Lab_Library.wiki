@@ -19,8 +19,8 @@ Note:
 
 3. **Set up GitHub**\
 
-	a) Create a GitHub account: https://github.com/
-	b) Create a new repository for your project.
+	a) Create a GitHub account: https://github.com/ \
+	b) Create a new repository for your project.\
 	c) Include a short `README.md` describing the project.
         
 4. **Install Visual Studio Code (VS Code)**
@@ -29,8 +29,7 @@ Note:
 
 # Getting familiar with VSCode:
 5. **Navigating VSCode**
-
-VSCode offers a walkthrough for new users. Feel free to go through these steps 
+VSCode offers a walkthrough for new users. Feel free to go through these steps. 
 
 6. **Connecting to cluster (remote development) in VSCode**
 Follow instructions here: https://www.youtube.com/watch?v=cOopQQIL8JU
@@ -43,22 +42,22 @@ Host LiSC
 ```
 
 Or follow prompts from VSCode itself:
-	For cluster select Linux, add first password
+	For cluster select Linux, add the first password from the email
 
 > [!NOTE]
-> Working in bash might create random errors when german vs english keyboards are used, keep this in mind for troubleshooting. US to DE keyboard cheatsheet can be found here: https://github.com/sk22/de-us-cheat-sheet?tab=readme-ov-file
+Working in bash may cause random errors when using German vs. English keyboards; keep this in mind for troubleshooting. US to DE keyboard cheatsheet can be found here: https://github.com/sk22/de-us-cheat-sheet?tab=readme-ov-file
 
-It should look something like this:
-   ![[Pasted image 20251209114645.png]]
+<!--It should look something like this:
+   ![[Pasted image 20251209114645.png]] -->
 
 7. **Open different folders:**
 
-You personal space:
+Your personal space:
 ```
 /lisc/home/users/[your user name (see email from LiSC)]
 ```
 
-This is the shared space between groups in the department (accessible for all group members)
+This is the shared space between groups in the department. It is accessible to all division/group members to view, but not to read or write.
 ```
 /lisc/project/botany/
 ```
@@ -69,26 +68,27 @@ In the tutorial skip to Set new password
 
 
 9. **Working folder set up:**
-Make one folder per project following this structure:
-	`raw_data` - folder containing symbolic links or (rarely) actual raw data files
-	`[name of your GitHub repository]` - cloned GitHub folder (see step 10), here you will take daily notes, develop the code, GitHub will provide version control
-	`[analysis folders ex. MAFFT]` - one folder per analysis / software to store big intermediate files. If files are small (less then 50 Mb) keep them in GitHub folder above
+Make one folder per project following this structure:\
+	`raw_data` - folder containing symbolic links or (rarely) actual raw data files\
+	`[name of your GitHub repository]` - cloned GitHub folder (you will set it up on the next step), here you will take daily notes, develop the code, GitHub will provide version control \
+	`[analysis folders ex. MAFFT]` - one folder per analysis/software to store big intermediate files. If files are small (less than 50 Mb), keep them in the GitHub folder above
 
 
 10. **Your GitHub repository on LiSC**
-    - When you first start using GitHub on cluster you will need to follow these steps:
+    - When you first start using GitHub on cluster, you will need to follow these steps:
 ```
-!!!!cd /lisc/home/user/shipilina/.ssh )might not save it
+cd ~
 ssh-keygen -t ed25519 -C "daria.shipilina@gmail.com"
 ```
 
-- At the current prompt you should see something like:
-`Enter file in which to save the key (/home/shipilina/.ssh/id_ed25519):`
+- At the current prompt, you should see something like:
+
+`Enter file in which to save the key (/home/shipilina/.ssh/id_ed25519):` 
+
 - Press **Enter** to accept the default path. 
 
 When asked:
-`Enter passphrase (empty for no passphrase):`
-    
+`Enter passphrase (empty for no passphrase):`    
 Either type a passphrase (recommended) and press Enter or just press Enter twice to leave it empty.
 
 You will see output similar to this: 
