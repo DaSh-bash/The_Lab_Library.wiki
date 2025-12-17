@@ -30,7 +30,7 @@ Note:
 
 	a) Download and install VS Code on your laptop: https://code.visualstudio.com/Download.
 
-# Getting familiar with VSCode:
+# Getting familiar with VSCode
 5. **Navigating VSCode**
 VSCode offers a walkthrough for new users. Feel free to go through these steps. 
 
