@@ -10,24 +10,29 @@
 <!--A temporary password for single use has been sent separately. You need to log in within 5 days of receiving the password; otherwise, it will expire automatically. We will change the password later in this tutorial. Please change your password after the first login, according to the How to section at [https://wiki.lisc.univie.ac.at/access/](https://wiki.lisc.univie.ac.at/access/ "https://wiki.lisc.univie.ac.at/access/"). -->
 
 
-2. **Working from home: Set up VPN** 
+2. **Working from home: Set up VPN**\
 https://zid.univie.ac.at/en/vpn/
 
 <!---
 Note: 
 ![[Pasted image 20251209113421.png|400]] --->
 
-3. **Set up GitHub**
+3. **Set up GitHub**\
+
 	a) Create a GitHub account: https://github.com/
+
 	b) Create a new repository for your project.
+
 	c) Include a short `README.md` describing the project.
         
 4. **Install Visual Studio Code (VS Code)**
+
 	a) Download and install VS Code on your laptop: https://code.visualstudio.com/Download.
 
 # Getting familiar with VSCode:
 5. **Navigating VSCode**
-Follow setting up VSCode walkthrough 
+
+VSCode offers a walkthrough for new users. Feel free to go through these steps 
 
 6. **Connecting to cluster (remote development) in VSCode**
 Follow instructions here: https://www.youtube.com/watch?v=cOopQQIL8JU
