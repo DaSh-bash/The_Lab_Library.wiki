@@ -144,12 +144,12 @@ https://www.youtube.com/watch?v=z5jZ9lrSpqk
 You can always use the terminal with traditional:
 
 > [!NOTE] Minimal GitHub cheatsheet:
-> `git clone URL`
-> `git status`
-> `git add .`
-> `git commit -m "message"`
-> `git push`
-> `git pull`
+`git clone URL`
+`git status`
+`git add .`
+`git commit -m "message"`
+`git push`
+`git pull`
 
 11. **Your daily log file**
 In your GitHub folder create log file, `[name of repository].log` 
