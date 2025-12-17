@@ -20,9 +20,7 @@ Note:
 3. **Set up GitHub**\
 
 	a) Create a GitHub account: https://github.com/
-
 	b) Create a new repository for your project.
-
 	c) Include a short `README.md` describing the project.
         
 4. **Install Visual Studio Code (VS Code)**
