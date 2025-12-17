@@ -4,9 +4,11 @@
 
 	b)  Wait for the confirmation email containing your login details 
 <!--, you will see something like this: ![[Pasted image 20251129075922.png]]-->
+
 	Read the email carefully and save it for further reference. Don't log in yet. We will change the password later in this tutorial 
 
-	c)  You will receive a separate email with a one-time password. Save it for future steps in this tutorial. <!--- A temporary password for single use has been sent separately. You need to log in within 5 days of receiving the password; otherwise, it will expire automatically. We will change the password later in this tutorial. Please change your password after the first login, according to the How to section at [https://wiki.lisc.univie.ac.at/access/](https://wiki.lisc.univie.ac.at/access/ "https://wiki.lisc.univie.ac.at/access/"). --->
+	c)  You will receive a separate email with a one-time password. Save it for future steps in this tutorial. 
+<!--A temporary password for single use has been sent separately. You need to log in within 5 days of receiving the password; otherwise, it will expire automatically. We will change the password later in this tutorial. Please change your password after the first login, according to the How to section at [https://wiki.lisc.univie.ac.at/access/](https://wiki.lisc.univie.ac.at/access/ "https://wiki.lisc.univie.ac.at/access/"). -->
 
 2. **Working from home: Set up VPN** 
 
