@@ -2,15 +2,19 @@
 
 	a)  Register for an account on the university HPC (LiSC): https://lisc.univie.ac.at/register.
 
-	b)  Wait for the confirmation email containing your login details, you will see something like this:
-	![[Pasted image 20251129075922.png]]
-	Read the email carefully and save for further reference. Don't log in yet, we will change the password later in this tutorial 
+	b)  Wait for the confirmation email containing your login details <!---, you will see something like this:
+	![[Pasted image 20251129075922.png]] --->
+	Read the email carefully and save it for further reference. Don't log in yet. We will change the password later in this tutorial 
 
-	c)  You will receive a separate email with a one-time password. Save it for future steps in this tutorial. A temporary password for single use has been sent separately. You need to log in within 5 days of receiving the password; otherwise, it will expire automatically. We will change the password later in this tutorial. Please change your password after the first login, according to the How to section at [https://wiki.lisc.univie.ac.at/access/](https://wiki.lisc.univie.ac.at/access/ "https://wiki.lisc.univie.ac.at/access/").
+	c)  You will receive a separate email with a one-time password. Save it for future steps in this tutorial. <!--- A temporary password for single use has been sent separately. You need to log in within 5 days of receiving the password; otherwise, it will expire automatically. We will change the password later in this tutorial. Please change your password after the first login, according to the How to section at [https://wiki.lisc.univie.ac.at/access/](https://wiki.lisc.univie.ac.at/access/ "https://wiki.lisc.univie.ac.at/access/"). --->
 
-2. **Working from home: Set up VPN** https://zid.univie.ac.at/en/vpn/
+2. **Working from home: Set up VPN** 
+
+https://zid.univie.ac.at/en/vpn/
+
+<!---
 Note: 
-![[Pasted image 20251209113421.png|400]]
+![[Pasted image 20251209113421.png|400]] --->
 
 3. **Set up GitHub**
 	a) Create a GitHub account: https://github.com/
