@@ -31,7 +31,7 @@ Note:
 5. **Navigating VSCode**
 VSCode offers a walkthrough for new users. Feel free to go through these steps. 
 
-6. **Connecting to cluster (remote development) in VSCode**
+6. **Connecting to cluster (remote development) in VSCode** \
 Follow instructions here: https://www.youtube.com/watch?v=cOopQQIL8JU
 Add these lines to your config:
 
