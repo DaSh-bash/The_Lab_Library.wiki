@@ -6,10 +6,11 @@
 <!--, you will see something like this: ![[Pasted image 20251129075922.png]]-->
 
 	c)  You will receive a separate email with a one-time password. Save it for future steps in this tutorial. 
+
 <!--A temporary password for single use has been sent separately. You need to log in within 5 days of receiving the password; otherwise, it will expire automatically. We will change the password later in this tutorial. Please change your password after the first login, according to the How to section at [https://wiki.lisc.univie.ac.at/access/](https://wiki.lisc.univie.ac.at/access/ "https://wiki.lisc.univie.ac.at/access/"). -->
 
-2. **Working from home: Set up VPN** 
 
+2. **Working from home: Set up VPN** 
 https://zid.univie.ac.at/en/vpn/
 
 <!---
