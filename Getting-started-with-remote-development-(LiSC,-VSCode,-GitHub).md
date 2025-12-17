@@ -110,21 +110,22 @@ The key's randomart image is:
 ```
         
 - Then show your public key:
-Open id_ed25519.pub in VSCode or in terminal using this line:
+Open id_ed25519.pub in VSCode or in terminal using this line: \
     `cat ~/.ssh/id_ed25519.pub`
 
 You will see some line!
     
-- Copy that whole line and add it in GitHub:  
-    GitHub (clink on your avatar) → Settings → SSH and GPG keys → New SSH key.
+- Copy the whole line you see in the file, switch to your browser and open your GitHub page:  
+    - GitHub (click on your avatar) → Settings → SSH and GPG keys → New SSH key.
+    - Paste the line
 
-![[Pasted image 20251209141858.png|500]]
+
+<!-- ![[Pasted image 20251209141858.png|500]] -->
 
 Key is created!
 
-
 - Back to your user folder on HPC, test ssh connection to GitHub
-`ssh -vT git@github.com`
+`ssh -vT git@github.com`  - if it is set correctly, you will not see any messages
 
 - Move to your project folder and from there do:
 ```
@@ -135,10 +136,12 @@ git config --global user.name "[your name]"
 git config --global user.email "[your email]" #email associated with GitHub account
 ```
 
+You should now be able to use GitHub inside of VSCode
+
 This tutorial explains running GitHub on VSCode (from minute 4:00):
 https://www.youtube.com/watch?v=z5jZ9lrSpqk
 
-You can always use terminal with traditional:
+You can always use the terminal with traditional:
 
 > [!NOTE] Minimal GitHub cheatsheet:
 > `git clone URL`
@@ -168,7 +171,7 @@ This is your personal project log/scratchpad, you can develop short scripts and 
 https://ksenia-bioinfo.medium.com/vscode-set-up-for-bioinformatics-1d2bf881c910
 https://www.youtube.com/watch?app=desktop&v=AB71rH3A4xc
 
-# Development
+<!-- # Development
 
 Password:
 
@@ -218,4 +221,4 @@ Reporting?
 
 Extra resources:
 https://ksenia-bioinfo.medium.com/vscode-set-up-for-bioinformatics-1d2bf881c910
-https://www.youtube.com/watch?app=desktop&v=AB71rH3A4xc
+https://www.youtube.com/watch?app=desktop&v=AB71rH3A4xc -->
