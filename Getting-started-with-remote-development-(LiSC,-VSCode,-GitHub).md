@@ -10,7 +10,7 @@
 <!--A temporary password for single use has been sent separately. You need to log in within 5 days of receiving the password; otherwise, it will expire automatically. We will change the password later in this tutorial. Please change your password after the first login, according to the How to section at [https://wiki.lisc.univie.ac.at/access/](https://wiki.lisc.univie.ac.at/access/ "https://wiki.lisc.univie.ac.at/access/"). -->
 
 
-2. **Working from home: Set up VPN**\
+2. **Working from home: Set up VPN**
 - Setup two two-factor:
 https://account.forms.univie.ac.at/zweiten-faktor-einrichten/index.html?lang=en
 - Follow instructions here:
