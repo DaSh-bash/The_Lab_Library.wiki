@@ -1,7 +1,6 @@
 Steps taken to build a custom conda environment according to LiSC's preferred method. In this example, we will build an environment to install OrthoFinder. 
 
 load the conda module on LiSC  
- 
 `module load Conda/Miniforge3`
 
 set the location you will be storing your custom conda environments and give your future environment a name. The location you keep the conda environments needs to be in the '/lisc/data/scratch' file system.   
