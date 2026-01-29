@@ -4,18 +4,18 @@ Steps taken to build a custom conda environment according to LiSC's preferred me
 `module load Conda/Miniforge3`
 
 2. Set the location you will be storing your custom conda environments and give your future environment a name. The location you keep the conda environments needs to be in the '/lisc/data/scratch' file system.  
-   `HOME=/lisc/data/scratch/botany/<your_project_directory>` 
+   `HOME=/lisc/data/scratch/botany/<your_project_directory>`  
 `ENVIR=<the_name_for_your_env>`
 
-!!! This step only needs to be done when you are configuring the .condarc file. !!!
-- make a few directories that we will work within. See the next section for the explanation of why we did this.
-- TDB opted to generate a directory dedicated to conda under his personal directory in the /botany group. This way it is easily located and accessed.
+_This step only needs to be done when you are configuring the .condarc file._
+1. Make a few directories that we will work within. See the next section for the explanation of why we did this. TDB opted to generate a directory dedicated to conda under his personal directory in the /botany group. This way it is easily located and accessed.
 
-For example: `/lisc/data/scratch/botany/TBuchloh_WickettLab/conda/conda-envs` (this directory needs to be established before you configure the .condarc file)
-`mkdir -p $HOME/conda/conda-envs`
-`mkdir -p $HOME/conda/conda-pkgs`
+For example:  
+ `/lisc/data/scratch/botany/TBuchloh_WickettLab/conda/conda-envs` (this directory needs to be established before you configure the .condarc file)  
+`mkdir -p $HOME/conda/conda-envs`  
+`mkdir -p $HOME/conda/conda-pkgs`  
 
-!!! This step only needs to be done when you are configuring the .condarc file. !!!
+_This step only needs to be done when you are configuring the .condarc file._
 
 Every user on LiSC has a .condarc file in their home directory which needs to be modified. 
 
