@@ -51,3 +51,6 @@ Save environment YAML
 Use this to rebuild conda env if you delete the environment:  
 `module load Conda/Miniforge3`  
 `conda env create -f $HOME/conda/conda_ymls/$ENVIR.yml`  
+
+---
+_Author: Thomas Buchloh_
