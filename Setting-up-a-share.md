@@ -6,7 +6,7 @@ Login to LiSC. In the terminal use command below to create a new share (private 
 
 `lisc_fileshare create`
 
-Example output (share with Chicago Botanical Garden):
+Example output (example):
 
 ```
 Your new share has been created.
@@ -66,8 +66,19 @@ Create the .ssh folder in the share directory and copy the public key:
 `ssh-keygen -e -f Uz0GFXuORN-rsa.pub -m RFC4716 >/lisc/fileshare/shares/0f2a2e8b8943488e-1773239878/.sftp/authorized_keys`
 
 # Sharing with external collaborators
-## rclone
-Collaborators should create a new rclone remote: \
+
+New share has been created!
+Folder that will contain transfer logs: /lisc/fileshare/configs/dafe99621c5445a8-1780743718
+Folder for your shared folders and files: /lisc/fileshare/shares/dafe99621c5445a8-1780743718
+Access URL: https://fileshare.lisc.univie.ac.at/dafe99621c5445a8-1780743718/
+
+Get your password with this one-time link, save password:
+https://secret.lisc.univie.ac.at/fileshare/0f2a2e8b8943488e-1773239878
+
+Folder should be open for you!
+
+## Transferring data with rclone
+On your server: create a new rclone remote: \
 `rclone config`
 
 rclone will output prompts in the command line \
@@ -78,9 +89,9 @@ n) New remote
 name> fileshare 
 Storage> sftp
 host> fileshare.lisc.univie.ac.at
-user> Uz0GFXuORN
+user> [your saved password]
 port> 275
-password> ujHxa5,-BEBzKWdRHFUK
+password> [your saved password]
 ```
 
 Finish config.
@@ -101,11 +112,11 @@ Some basic options:
 4. Sync folder:
 `rclone sync /local/folder fileshare:/ --progress`
 
-## sftp
+## Transferring data with  sftp
 Sharing files using standard sftp protocol is also possible, but slower
 
-`sftp -P 275 Uz0GFXuORN@fileshare.lisc.univie.ac.at`
-(Usee the same password as above)
+`sftp -P 275 uUvq95425Y@fileshare.lisc.univie.ac.at`
+(Use the same password as above)
 
 ## SMB
 SMB is a network file-sharing protocol that lets you access a remote folder like a normal drive on your computer. You open the shared path and copy files to and from it using your file manager.
